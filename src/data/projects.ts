@@ -110,7 +110,7 @@ export const PROJECTS: ProjectStory[] = [
     },
     links: [
       { label: "Methodology", action: "open-modal" },
-      { label: "CT Thread", href: "https://x.com", external: true }
+      { label: "CT Thread", href: "https://x.com/dev_sorforaj", external: true }
     ],
     deepDive: {
       architecture: [

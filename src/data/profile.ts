@@ -24,7 +24,7 @@ export interface ProfileData {
 export const PROFILE: ProfileData = {
   brandCode: "SFJ // 01",
   name: "Sorforaj",
-  handle: "@sorforaj",
+  handle: "@dev_sorforaj",
   roleTitle: "CT Builder, On-Chain Researcher & Product Operator",
   eyebrowStatus: "ACTIVE ON CRYPTO TWITTER · SHIPPING CONSUMER WEB3 TOOLS",
   headline: "Researching on-chain market structure. Shipping tools people actually use.",

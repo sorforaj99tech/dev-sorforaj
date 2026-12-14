@@ -8,23 +8,23 @@ export const SOCIALS: {
   channels: SocialChannel[];
 } = {
   email: "hello@sorforaj.xyz",
-  primaryDmUrl: "https://x.com/sorforaj",
+  primaryDmUrl: "https://x.com/dev_sorforaj",
   primaryDmLabel: "DM / X",
   availabilityNote:
     "Best reached via X DMs or Telegram for product feedback, early testnet QA sprints, on-chain research collaborations, and builder conversations.",
   channels: [
     {
       platform: "X (Twitter)",
-      handle: "@sorforaj",
+      handle: "@dev_sorforaj",
       description: "Daily market structure notes, threads & shipped updates",
-      href: "https://x.com/sorforaj",
+      href: "https://x.com/dev_sorforaj",
       badge: "Primary"
     },
     {
       platform: "Telegram",
-      handle: "@sorforaj",
+      handle: "@dev_sorforaj",
       description: "Direct builder & operator coordination",
-      href: "https://t.me/sorforaj",
+      href: "https://t.me/dev_sorforaj",
       badge: "Fastest"
     },
     {
@@ -36,7 +36,7 @@ export const SOCIALS: {
     },
     {
       platform: "Farcaster",
-      handle: "@sorforaj",
+      handle: "@dev_sorforaj",
       description: "On-chain product logs & builder channel dispatches",
       href: "https://warpcast.com",
       badge: "Social"
